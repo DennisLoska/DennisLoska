@@ -28,9 +28,9 @@ I work on the AI Phone Assistant at [Doctolib](https://www.doctolib.de). In my f
       From one request to a reviewed pull request. Reviewers on different models try to break the result before it may merge.
     </td>
     <td width="50%" valign="top">
-      <a href="https://dennisloska.com/#voka"><img src="assets/voka.jpg" alt="Voka concept graph with related technical terms" width="100%"></a>
-      <h3><a href="https://dennisloska.com/#voka">Voka</a></h3>
-      Turns your coding sessions into flashcards and brings each one back before you forget it. Repository coming soon.
+      <a href="https://github.com/DennisLoska/voka"><img src="assets/voka.jpg" alt="Voka concept graph with related technical terms" width="100%"></a>
+      <h3><a href="https://github.com/DennisLoska/voka">Voka</a></h3>
+      Turns your coding sessions into flashcards and brings each one back before you forget it.
     </td>
   </tr>
   <tr>
