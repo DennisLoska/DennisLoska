@@ -23,9 +23,9 @@ I work on the AI Phone Assistant at [Doctolib](https://www.doctolib.de). In my f
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/DennisLoska/skills"><img src="assets/harness.jpg" alt="Six stars in a line: Shape, Plan, Test, Build, Council, Merge" width="100%"></a>
-      <h3><a href="https://github.com/DennisLoska/skills">Cybernetic Harness</a></h3>
-      From one request to a reviewed pull request. Reviewers on different models try to break the result before it may merge.
+      <a href="https://github.com/DennisLoska/kaiba"><img src="assets/kaiba.jpg" alt="Kaiba canvas of a finished epic, from its charter through four waves to acceptance" width="100%"></a>
+      <h3><a href="https://github.com/DennisLoska/kaiba">Kaiba</a></h3>
+      From one request to a reviewed pull request, or a whole epic in parallel waves. Reviewers on different models try to break the result before it may merge.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/DennisLoska/voka"><img src="assets/voka.jpg" alt="Voka concept graph with related technical terms" width="100%"></a>
